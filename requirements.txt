@@ -1,0 +1,6 @@
+google-generativeai
+gtts
+elevenlabs
+python-dotenv
+requests
+pydantic
